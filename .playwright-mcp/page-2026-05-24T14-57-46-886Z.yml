@@ -1,0 +1,72 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - heading "YOLO26 浏览器端实时检测" [level=1] [ref=e6]
+        - paragraph [ref=e7]: Real-time Vision AI · 课程汇报展示
+      - button "EN" [ref=e8]:
+        - img
+        - generic [ref=e9]: EN
+    - generic [ref=e10]:
+      - generic [ref=e11]:
+        - heading "实时检测 · Live Demo" [level=2] [ref=e12]:
+          - text: 实时检测
+          - generic [ref=e13]: · Live Demo
+        - paragraph [ref=e14]: 完全在浏览器中运行 · 图片和视频不会上传到任何服务器
+      - generic [ref=e15]:
+        - generic [ref=e16]:
+          - generic [ref=e17]:
+            - tablist [ref=e18]:
+              - tab "图片上传" [selected] [ref=e19]:
+                - img
+                - text: 图片上传
+              - tab "摄像头实时" [ref=e20]:
+                - img
+                - text: 摄像头实时
+            - tabpanel "图片上传" [ref=e21]:
+              - generic [ref=e24] [cursor=pointer]:
+                - generic [ref=e25]:
+                  - img [ref=e26]
+                  - heading "拖放图片到此处" [level=3] [ref=e29]
+                  - paragraph [ref=e30]: 或点击选择本地文件
+                  - generic [ref=e31]:
+                    - img [ref=e32]
+                    - text: 选择图片
+                  - paragraph [ref=e36]: 支持 JPG/PNG/WebP · 图片不会上传任何服务器
+                - button "拖放图片到此处 或点击选择本地文件 选择图片 支持 JPG/PNG/WebP · 图片不会上传任何服务器" [ref=e37]
+          - generic [ref=e38]:
+            - generic [ref=e39]:
+              - img
+              - text: yolo26n
+            - generic [ref=e40]: 等待输入...
+          - generic [ref=e41]:
+            - generic [ref=e43]: 当前帧检测明细
+            - generic [ref=e44]: 暂无检测结果。试试上传图片或启动摄像头。
+        - generic [ref=e46]:
+          - generic [ref=e48]:
+            - text: 检测设置
+            - img [ref=e49]
+          - generic [ref=e51]:
+            - generic [ref=e52]:
+              - generic [ref=e53]: 模型
+              - tablist [ref=e55]:
+                - tab "YOLO26n" [selected] [ref=e56]
+                - tab "YOLO11n" [ref=e57]
+              - paragraph [ref=e58]: YOLO26n · NMS-free 端到端 · 最新版 (2025)
+            - generic [ref=e59]:
+              - generic [ref=e60]:
+                - generic [ref=e61]: 置信度阈值
+                - generic [ref=e62]: "0.25"
+              - paragraph [ref=e66]: 低于此值的检测会被丢弃。常用 0.25-0.5。
+            - generic [ref=e67]:
+              - generic [ref=e68]: 输入尺寸
+              - tablist [ref=e70]:
+                - tab "320" [ref=e71]
+                - tab "480" [ref=e72]
+                - tab "640" [selected] [ref=e73]
+              - paragraph [ref=e74]: 尺寸越小越快,但小目标检测能力会下降。
+            - button "重置累计统计" [ref=e75]:
+              - img
+              - text: 重置累计统计
+    - paragraph [ref=e77]: YOLO26 + ONNX Runtime Web · 浏览器端推理 · 数据不离开设备
+  - region "Notifications alt+T"

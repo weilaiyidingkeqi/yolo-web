@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p ~/.claude/skills/find-skills)",
+      "Bash(cp /tmp/vercel-skills-temp/skills/find-skills/SKILL.md ~/.claude/skills/find-skills/SKILL.md)",
+      "Read(//c/Users/weila/.claude/skills/**)",
+      "Bash(mv .claude .claude.bak)",
+      "Bash(mv frontend-design *)",
+      "Bash(npx --yes create-next-app@^15 . --typescript --tailwind --app --no-src-dir --import-alias \"@/*\" --use-npm --eslint --turbopack --yes)",
+      "Bash(rm -rf .claude)",
+      "Bash(mv .claude.bak .claude)",
+      "Bash(rm -rf frontend-design.bak)",
+      "Bash(mv .claude __claude_bk__)",
+      "Bash(mv scripts *)",
+      "mcp__plugin_playwright_playwright__browser_navigate",
+      "mcp__plugin_playwright_playwright__browser_snapshot",
+      "mcp__plugin_playwright_playwright__browser_console_messages",
+      "mcp__plugin_playwright_playwright__browser_take_screenshot",
+      "mcp__plugin_playwright_playwright__browser_click",
+      "mcp__plugin_playwright_playwright__browser_file_upload",
+      "mcp__plugin_playwright_playwright__browser_close",
+      "mcp__plugin_playwright_playwright__browser_tabs",
+      "mcp__plugin_playwright_playwright__browser_press_key",
+      "mcp__plugin_playwright_playwright__browser_resize"
+    ]
+  }
+}

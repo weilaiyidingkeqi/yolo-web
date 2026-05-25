@@ -1,0 +1,584 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - heading "YOLO26 浏览器端实时检测" [level=1] [ref=e6]
+        - paragraph [ref=e7]: Real-time Vision AI · 课程汇报展示
+      - button "EN" [ref=e8]:
+        - img
+        - generic [ref=e9]: EN
+    - generic [ref=e11]:
+      - generic [ref=e14]: YOLO26 · ONNX RUNTIME WEB · 2026 课程展示
+      - generic [ref=e15]:
+        - heading "在浏览器中运行" [level=1] [ref=e16]
+        - heading "YOLO26" [level=2] [ref=e17]
+      - paragraph [ref=e18]: 完全在浏览器中运行的目标检测系统 · 数据不离开设备 · WebGPU 加速 · 零后端成本
+      - generic [ref=e19]:
+        - link "立即体验" [ref=e20] [cursor=pointer]:
+          - /url: "#live-demo"
+          - text: 立即体验
+          - img
+        - link "查看路线图" [ref=e21] [cursor=pointer]:
+          - /url: "#roadmap"
+          - text: 查看路线图
+          - img
+      - generic [ref=e22]:
+        - generic [ref=e23]:
+          - generic [ref=e24]: 100%
+          - generic [ref=e25]: 浏览器推理
+        - generic [ref=e26]:
+          - generic [ref=e27]: $0
+          - generic [ref=e28]: 服务器成本
+        - generic [ref=e29]:
+          - generic [ref=e30]: "80"
+          - generic [ref=e31]: COCO 类别
+        - generic [ref=e32]:
+          - generic [ref=e33]: WebGPU
+          - generic [ref=e34]: 硬件加速
+    - generic [ref=e35]:
+      - generic [ref=e36]:
+        - heading "实时检测 · Live Demo" [level=2] [ref=e37]:
+          - text: 实时检测
+          - generic [ref=e38]: · Live Demo
+        - paragraph [ref=e39]: 完全在浏览器中运行 · 图片和视频不会上传到任何服务器
+      - generic [ref=e40]:
+        - generic [ref=e41]:
+          - generic [ref=e42]:
+            - tablist [ref=e43]:
+              - tab "图片" [selected] [ref=e44]:
+                - img
+                - text: 图片
+              - tab "摄像头" [ref=e45]:
+                - img
+                - text: 摄像头
+              - tab "视频" [ref=e46]:
+                - img
+                - text: 视频
+            - tabpanel "图片" [ref=e47]:
+              - generic [ref=e50] [cursor=pointer]:
+                - generic [ref=e51]:
+                  - img [ref=e52]
+                  - heading "拖放图片到此处" [level=3] [ref=e55]
+                  - paragraph [ref=e56]: 或点击选择本地文件
+                  - generic [ref=e57]:
+                    - img [ref=e58]
+                    - text: 选择图片
+                  - paragraph [ref=e62]: 支持 JPG/PNG/WebP · 图片不会上传任何服务器
+                - button "拖放图片到此处 或点击选择本地文件 选择图片 支持 JPG/PNG/WebP · 图片不会上传任何服务器" [ref=e63]
+          - generic [ref=e64]:
+            - generic [ref=e65]:
+              - img
+              - text: yolo26n
+            - generic [ref=e66]: 等待输入...
+          - generic [ref=e67]:
+            - generic [ref=e69]: 当前帧检测明细
+            - generic [ref=e70]: 暂无检测结果。试试上传图片或启动摄像头。
+        - generic [ref=e72]:
+          - generic [ref=e74]:
+            - text: 检测设置
+            - img [ref=e75]
+          - generic [ref=e77]:
+            - generic [ref=e78]:
+              - generic [ref=e79]: 模型
+              - tablist [ref=e81]:
+                - tab "YOLO26n" [selected] [ref=e82]
+                - tab "YOLO11n" [ref=e83]
+              - paragraph [ref=e84]: YOLO26n · NMS-free 端到端 · 最新版 (2025)
+            - generic [ref=e85]:
+              - generic [ref=e86]:
+                - generic [ref=e87]: 置信度阈值
+                - generic [ref=e88]: "0.25"
+              - paragraph [ref=e92]: 低于此值的检测会被丢弃。常用 0.25-0.5。
+            - generic [ref=e93]:
+              - generic [ref=e94]: 输入尺寸
+              - tablist [ref=e96]:
+                - tab "320" [ref=e97]
+                - tab "480" [ref=e98]
+                - tab "640" [selected] [ref=e99]
+              - paragraph [ref=e100]: 尺寸越小越快,但小目标检测能力会下降。
+            - button "重置累计统计" [ref=e101]:
+              - img
+              - text: 重置累计统计
+    - generic [ref=e102]:
+      - heading "检测分析" [level=2] [ref=e104]
+      - generic [ref=e105]:
+        - generic [ref=e106]:
+          - generic [ref=e109]: 类别分布
+          - generic [ref=e111]: 暂无累计数据
+        - generic [ref=e112]:
+          - generic [ref=e114]: 置信度分布
+          - generic [ref=e116]: 运行检测后会展示置信度分布
+        - generic [ref=e117]:
+          - generic [ref=e119]: 延迟时序
+          - generic [ref=e121]: 运行检测后会展示延迟变化
+    - generic [ref=e124]:
+      - img [ref=e125]
+      - text: 加载样本中...
+    - generic [ref=e128]:
+      - generic [ref=e129]:
+        - generic [ref=e130]: 01 / 工作原理
+        - heading "技术管线" [level=2] [ref=e131]
+        - paragraph [ref=e132]: 从像素到检测框,五个阶段全部在你的浏览器中完成。
+      - generic [ref=e133]:
+        - generic [ref=e135]:
+          - generic [ref=e136]:
+            - generic [ref=e137]: "01"
+            - img [ref=e138]
+          - heading "输入采集" [level=3] [ref=e141]
+          - paragraph [ref=e142]: 摄像头或本地图片/视频,通过 getUserMedia 或文件上传
+        - generic [ref=e144]:
+          - generic [ref=e145]:
+            - generic [ref=e146]: "02"
+            - img [ref=e147]
+          - heading "Letterbox 预处理" [level=3] [ref=e152]
+          - paragraph [ref=e153]: 保持宽高比 resize 到 640×640,灰色填充
+        - generic [ref=e155]:
+          - generic [ref=e156]:
+            - generic [ref=e157]: "03"
+            - img [ref=e158]
+          - heading "ONNX 推理" [level=3] [ref=e161]
+          - paragraph [ref=e162]: WebGPU 优先,WASM 兜底。InferenceSession 单例复用
+        - generic [ref=e164]:
+          - generic [ref=e165]:
+            - generic [ref=e166]: "04"
+            - img [ref=e167]
+          - heading "解码张量" [level=3] [ref=e172]
+          - paragraph [ref=e173]: (1, 300, 6) → 检测框 + 置信度 + 类别。YOLO26 端到端,无需 NMS
+        - generic [ref=e175]:
+          - generic [ref=e176]:
+            - generic [ref=e177]: "05"
+            - img [ref=e178]
+          - heading "Canvas 渲染" [level=3] [ref=e182]
+          - paragraph [ref=e183]: 实时画 bounding box + 中英文标签 + 类别配色
+      - generic [ref=e185]:
+        - img
+        - text: 数据从不离开你的设备 · 无后端 · 隐私友好
+    - generic [ref=e187]:
+      - generic [ref=e188]:
+        - generic [ref=e189]: 03 / 阶段进阶
+        - heading "六阶段技术体系" [level=2] [ref=e190]
+        - paragraph [ref=e191]: 从快速入门到企业闭环,每个阶段独立可验收。
+      - generic [ref=e192]:
+        - generic [ref=e194]:
+          - generic [ref=e195]:
+            - generic [ref=e196]: "01"
+            - generic [ref=e197]: 3 天
+          - heading "快速入门" [level=3] [ref=e198]
+          - paragraph [ref=e199]: 搭环境,跑通预测/训练/验证/导出,建立整体手感。
+          - generic [ref=e200]:
+            - generic [ref=e201]: 关键能力
+            - generic [ref=e202]:
+              - generic [ref=e203]: ultralytics CLI
+              - generic [ref=e204]: predict / train / val
+              - generic [ref=e205]: ONNX export
+        - generic [ref=e207]:
+          - generic [ref=e208]:
+            - generic [ref=e209]: "02"
+            - generic [ref=e210]: 第 1-2 周
+          - heading "数据集与训练" [level=3] [ref=e211]
+          - paragraph [ref=e212]: 理解 YOLO 标注格式,学会数据集质量诊断与划分。
+          - generic [ref=e213]:
+            - generic [ref=e214]: 关键能力
+            - generic [ref=e215]:
+              - generic [ref=e216]: YOLO 标注规范
+              - generic [ref=e217]: CVAT / Roboflow
+              - generic [ref=e218]: train/val/test 划分
+        - generic [ref=e220]:
+          - generic [ref=e221]:
+            - generic [ref=e222]: "03"
+            - generic [ref=e223]: 第 3-4 周
+          - heading "原理与模型结构" [level=3] [ref=e224]
+          - paragraph [ref=e225]: 从会用 API 走到能解释模型为什么这样设计。
+          - generic [ref=e226]:
+            - generic [ref=e227]: 关键能力
+            - generic [ref=e228]:
+              - generic [ref=e229]: Backbone / Neck / Head
+              - generic [ref=e230]: Anchor-free, NMS-free
+              - generic [ref=e231]: IoU / GIoU / DIoU
+        - generic [ref=e233]:
+          - generic [ref=e234]:
+            - generic [ref=e235]: "04"
+            - generic [ref=e236]: 第 5-6 周
+          - heading "调参与误差分析" [level=3] [ref=e237]
+          - paragraph [ref=e238]: 面对漏检、误检、定位偏差,按方法论迭代。
+          - generic [ref=e239]:
+            - generic [ref=e240]: 关键能力
+            - generic [ref=e241]:
+              - generic [ref=e242]: confusion matrix
+              - generic [ref=e243]: PR / F1 curves
+              - generic [ref=e244]: 数据迭代
+        - generic [ref=e246]:
+          - generic [ref=e247]:
+            - generic [ref=e248]: "05"
+            - generic [ref=e249]: 第 7-8 周
+          - heading "部署与加速" [level=3] [ref=e250]
+          - paragraph [ref=e251]: 把模型从 .pt 推到 ONNX / TensorRT / OpenVINO 产品端。
+          - generic [ref=e252]:
+            - generic [ref=e253]: 关键能力
+            - generic [ref=e254]:
+              - generic [ref=e255]: ONNX Runtime
+              - generic [ref=e256]: TensorRT
+              - generic [ref=e257]: FP16 / INT8 量化
+        - generic [ref=e259]:
+          - generic [ref=e260]:
+            - generic [ref=e261]: "06"
+            - generic [ref=e262]: 贯穿全程
+          - heading "企业级项目闭环" [level=3] [ref=e263]
+          - paragraph [ref=e264]: 数据 → baseline → 误差分析 → 部署 → 监控 → 迭代,完整运营循环。
+          - generic [ref=e265]:
+            - generic [ref=e266]: 关键能力
+            - generic [ref=e267]:
+              - generic [ref=e268]: dataset 版本
+              - generic [ref=e269]: 实验记录
+              - generic [ref=e270]: 部署文档
+              - generic [ref=e271]: 监控与回归
+    - generic [ref=e273]:
+      - generic [ref=e274]:
+        - generic [ref=e275]:
+          - generic [ref=e276]: 02 / 学习路线
+          - heading "8 周企业级路线" [level=2] [ref=e277]
+          - paragraph [ref=e278]: 从能用 API 到能交付企业项目,每周一个明确产出。
+        - generic [ref=e280]: 当前进度 · 第 4 周
+      - generic [ref=e282]:
+        - generic [ref=e283]:
+          - generic [ref=e284]:
+            - img [ref=e286]
+            - generic [ref=e288]: 第 1 周
+          - generic [ref=e290]: 跑通预测、训练、验证、导出
+          - generic [ref=e291]:
+            - generic [ref=e292]: 产出
+            - generic [ref=e293]: 项目 1 Demo
+        - generic [ref=e294]:
+          - generic [ref=e295]:
+            - img [ref=e297]
+            - generic [ref=e299]: 第 2 周
+          - generic [ref=e301]: YOLO 数据格式、CVAT/Roboflow、数据集准备
+          - generic [ref=e302]:
+            - generic [ref=e303]: 产出
+            - generic [ref=e304]: 数据集规范 + 第一版数据
+        - generic [ref=e305]:
+          - generic [ref=e306]:
+            - img [ref=e308]
+            - generic [ref=e310]: 第 3 周
+          - generic [ref=e312]: 自定义模型训练、指标理解
+          - generic [ref=e313]:
+            - generic [ref=e314]: 产出
+            - generic [ref=e315]: 第一轮训练报告
+        - generic [ref=e316]:
+          - generic [ref=e317]:
+            - img [ref=e319]
+            - generic [ref=e321]: 第 4 周
+          - generic [ref=e323]: YOLO 原理、YOLOv1、YOLOv10
+          - generic [ref=e324]:
+            - generic [ref=e325]: 产出
+            - generic [ref=e326]: 架构笔记 + 原理图
+        - generic [ref=e327]:
+          - generic [ref=e328]:
+            - img [ref=e330]
+            - generic [ref=e339]: 第 5 周
+          - generic [ref=e341]: 系统调参、模型尺寸对比
+          - generic [ref=e342]:
+            - generic [ref=e343]: 产出
+            - generic [ref=e344]: 实验对比表
+        - generic [ref=e345]:
+          - generic [ref=e346]:
+            - img [ref=e348]
+            - generic [ref=e357]: 第 6 周
+          - generic [ref=e359]: 工业缺陷项目迭代
+          - generic [ref=e360]:
+            - generic [ref=e361]: 产出
+            - generic [ref=e362]: 项目 2 完成版
+        - generic [ref=e363]:
+          - generic [ref=e364]:
+            - img [ref=e366]
+            - generic [ref=e375]: 第 7 周
+          - generic [ref=e377]: ONNX、TensorRT、OpenVINO
+          - generic [ref=e378]:
+            - generic [ref=e379]: 产出
+            - generic [ref=e380]: 推理速度对比
+        - generic [ref=e381]:
+          - generic [ref=e382]:
+            - img [ref=e384]
+            - generic [ref=e393]: 第 8 周
+          - generic [ref=e395]: 实时检测系统 + 作品集整理
+          - generic [ref=e396]:
+            - generic [ref=e397]: 产出
+            - generic [ref=e398]: 项目 3 + README + 部署文档
+    - generic [ref=e400]:
+      - generic [ref=e401]:
+        - generic [ref=e402]:
+          - generic [ref=e403]: 04 / 概念清单
+          - heading "核心知识检查表" [level=2] [ref=e404]
+          - paragraph [ref=e405]: 点击勾选已掌握的概念。汇报时可实时演示能力覆盖。
+        - generic [ref=e406]:
+          - generic [ref=e407]:
+            - text: "0"
+            - generic [ref=e408]: / 32
+          - button "清空勾选" [ref=e409]:
+            - img
+            - text: 清空勾选
+      - generic [ref=e410]:
+        - generic [ref=e412]:
+          - generic [ref=e413]:
+            - heading "评估指标" [level=3] [ref=e414]
+            - generic [ref=e415]: 0 / 8
+          - list [ref=e416]:
+            - listitem [ref=e417]:
+              - checkbox "Precision" [ref=e418]
+              - checkbox
+              - generic [ref=e419] [cursor=pointer]: Precision
+            - listitem [ref=e420]:
+              - checkbox "Recall" [ref=e421]
+              - checkbox
+              - generic [ref=e422] [cursor=pointer]: Recall
+            - listitem [ref=e423]:
+              - checkbox "F1 score" [ref=e424]
+              - checkbox
+              - generic [ref=e425] [cursor=pointer]: F1 score
+            - listitem [ref=e426]:
+              - checkbox "IoU" [ref=e427]
+              - checkbox
+              - generic [ref=e428] [cursor=pointer]: IoU
+            - listitem [ref=e429]:
+              - checkbox "mAP50" [ref=e430]
+              - checkbox
+              - generic [ref=e431] [cursor=pointer]: mAP50
+            - listitem [ref=e432]:
+              - checkbox "mAP50-95" [ref=e433]
+              - checkbox
+              - generic [ref=e434] [cursor=pointer]: mAP50-95
+            - listitem [ref=e435]:
+              - checkbox "Confusion matrix" [ref=e436]
+              - checkbox
+              - generic [ref=e437] [cursor=pointer]: Confusion matrix
+            - listitem [ref=e438]:
+              - checkbox "PR curve" [ref=e439]
+              - checkbox
+              - generic [ref=e440] [cursor=pointer]: PR curve
+        - generic [ref=e442]:
+          - generic [ref=e443]:
+            - heading "模型结构" [level=3] [ref=e444]
+            - generic [ref=e445]: 0 / 8
+          - list [ref=e446]:
+            - listitem [ref=e447]:
+              - checkbox "Backbone" [ref=e448]
+              - checkbox
+              - generic [ref=e449] [cursor=pointer]: Backbone
+            - listitem [ref=e450]:
+              - checkbox "Neck" [ref=e451]
+              - checkbox
+              - generic [ref=e452] [cursor=pointer]: Neck
+            - listitem [ref=e453]:
+              - checkbox "Detection head" [ref=e454]
+              - checkbox
+              - generic [ref=e455] [cursor=pointer]: Detection head
+            - listitem [ref=e456]:
+              - checkbox "Feature pyramid" [ref=e457]
+              - checkbox
+              - generic [ref=e458] [cursor=pointer]: Feature pyramid
+            - listitem [ref=e459]:
+              - checkbox "Anchor-based" [ref=e460]
+              - checkbox
+              - generic [ref=e461] [cursor=pointer]: Anchor-based
+            - listitem [ref=e462]:
+              - checkbox "Anchor-free" [ref=e463]
+              - checkbox
+              - generic [ref=e464] [cursor=pointer]: Anchor-free
+            - listitem [ref=e465]:
+              - checkbox "NMS" [ref=e466]
+              - checkbox
+              - generic [ref=e467] [cursor=pointer]: NMS
+            - listitem [ref=e468]:
+              - checkbox "NMS-free / end-to-end" [ref=e469]
+              - checkbox
+              - generic [ref=e470] [cursor=pointer]: NMS-free / end-to-end
+        - generic [ref=e472]:
+          - generic [ref=e473]:
+            - heading "数据问题" [level=3] [ref=e474]
+            - generic [ref=e475]: 0 / 7
+          - list [ref=e476]:
+            - listitem [ref=e477]:
+              - checkbox "类别定义清晰" [ref=e478]
+              - checkbox
+              - generic [ref=e479] [cursor=pointer]: 类别定义清晰
+            - listitem [ref=e480]:
+              - checkbox "标注一致" [ref=e481]
+              - checkbox
+              - generic [ref=e482] [cursor=pointer]: 标注一致
+            - listitem [ref=e483]:
+              - checkbox "数据泄漏" [ref=e484]
+              - checkbox
+              - generic [ref=e485] [cursor=pointer]: 数据泄漏
+            - listitem [ref=e486]:
+              - checkbox "类别不平衡" [ref=e487]
+              - checkbox
+              - generic [ref=e488] [cursor=pointer]: 类别不平衡
+            - listitem [ref=e489]:
+              - checkbox "小目标" [ref=e490]
+              - checkbox
+              - generic [ref=e491] [cursor=pointer]: 小目标
+            - listitem [ref=e492]:
+              - checkbox "遮挡 & 复杂背景" [ref=e493]
+              - checkbox
+              - generic [ref=e494] [cursor=pointer]: 遮挡 & 复杂背景
+            - listitem [ref=e495]:
+              - checkbox "train/val/test 划分" [ref=e496]
+              - checkbox
+              - generic [ref=e497] [cursor=pointer]: train/val/test 划分
+        - generic [ref=e499]:
+          - generic [ref=e500]:
+            - heading "部署能力" [level=3] [ref=e501]
+            - generic [ref=e502]: 0 / 9
+          - list [ref=e503]:
+            - listitem [ref=e504]:
+              - checkbox "PyTorch 推理" [ref=e505]
+              - checkbox
+              - generic [ref=e506] [cursor=pointer]: PyTorch 推理
+            - listitem [ref=e507]:
+              - checkbox "ONNX 导出" [ref=e508]
+              - checkbox
+              - generic [ref=e509] [cursor=pointer]: ONNX 导出
+            - listitem [ref=e510]:
+              - checkbox "ONNX Runtime" [ref=e511]
+              - checkbox
+              - generic [ref=e512] [cursor=pointer]: ONNX Runtime
+            - listitem [ref=e513]:
+              - checkbox "TensorRT" [ref=e514]
+              - checkbox
+              - generic [ref=e515] [cursor=pointer]: TensorRT
+            - listitem [ref=e516]:
+              - checkbox "OpenVINO" [ref=e517]
+              - checkbox
+              - generic [ref=e518] [cursor=pointer]: OpenVINO
+            - listitem [ref=e519]:
+              - checkbox "FP16" [ref=e520]
+              - checkbox
+              - generic [ref=e521] [cursor=pointer]: FP16
+            - listitem [ref=e522]:
+              - checkbox "INT8" [ref=e523]
+              - checkbox
+              - generic [ref=e524] [cursor=pointer]: INT8
+            - listitem [ref=e525]:
+              - checkbox "服务化 API" [ref=e526]
+              - checkbox
+              - generic [ref=e527] [cursor=pointer]: 服务化 API
+            - listitem [ref=e528]:
+              - checkbox "性能测试" [ref=e529]
+              - checkbox
+              - generic [ref=e530] [cursor=pointer]: 性能测试
+    - generic [ref=e532]:
+      - generic [ref=e533]:
+        - generic [ref=e534]: 05 / 实战项目
+        - heading "三个递进项目" [level=2] [ref=e535]
+        - paragraph [ref=e536]: 从 demo 到企业系统,逐步建立工程能力。
+      - generic [ref=e537]:
+        - generic [ref=e539]:
+          - generic [ref=e540]:
+            - generic [ref=e541]: "01"
+            - generic [ref=e542]:
+              - img
+              - text: 已完成
+          - generic [ref=e543]:
+            - heading "通用物体检测 Demo" [level=3] [ref=e544]
+            - paragraph [ref=e545]: General Detection Demo
+          - generic [ref=e546]:
+            - generic [ref=e547]: 目标
+            - paragraph [ref=e548]: 建立信心,跑通完整检测流程
+          - generic [ref=e549]:
+            - generic [ref=e550]: 内容
+            - list [ref=e551]:
+              - listitem [ref=e552]:
+                - generic [ref=e553]: ·
+                - generic [ref=e554]: 使用预训练 YOLO26 / YOLO11
+              - listitem [ref=e555]:
+                - generic [ref=e556]: ·
+                - generic [ref=e557]: 图片、视频、摄像头三种输入
+              - listitem [ref=e558]:
+                - generic [ref=e559]: ·
+                - generic [ref=e560]: 导出检测框 + JSON 结果
+              - listitem [ref=e561]:
+                - generic [ref=e562]: ·
+                - generic [ref=e563]: 切换不同模型尺寸
+          - generic [ref=e564]:
+            - generic [ref=e565]: ultralytics
+            - generic [ref=e566]: predict CLI
+            - generic [ref=e567]: model n/s/m/l/x
+            - generic [ref=e568]: ONNX export
+          - link "查看代码" [ref=e569] [cursor=pointer]:
+            - /url: "#"
+            - text: 查看代码
+            - img [ref=e570]
+        - generic [ref=e574]:
+          - generic [ref=e575]:
+            - generic [ref=e576]: "02"
+            - generic [ref=e577]: 进行中
+          - generic [ref=e579]:
+            - heading "工业缺陷检测" [level=3] [ref=e580]
+            - paragraph [ref=e581]: Industrial Defect Detection
+          - generic [ref=e582]:
+            - generic [ref=e583]: 目标
+            - paragraph [ref=e584]: 贴近企业场景,完成数据闭环
+          - generic [ref=e585]:
+            - generic [ref=e586]: 内容
+            - list [ref=e587]:
+              - listitem [ref=e588]:
+                - generic [ref=e589]: ·
+                - generic [ref=e590]: 自建小数据集 + 标注规范
+              - listitem [ref=e591]:
+                - generic [ref=e592]: ·
+                - generic [ref=e593]: CVAT / Roboflow 协作标注
+              - listitem [ref=e594]:
+                - generic [ref=e595]: ·
+                - generic [ref=e596]: 训练 baseline + 3 轮数据迭代
+              - listitem [ref=e597]:
+                - generic [ref=e598]: ·
+                - generic [ref=e599]: 误差案例分析报告
+          - generic [ref=e600]:
+            - generic [ref=e602]: 进度 55%
+            - progressbar [ref=e603]
+          - generic [ref=e605]:
+            - generic [ref=e606]: dataset versioning
+            - generic [ref=e607]: annotation QA
+            - generic [ref=e608]: error analysis
+            - generic [ref=e609]: experiment log
+          - link "查看代码" [ref=e610] [cursor=pointer]:
+            - /url: "#"
+            - text: 查看代码
+            - img [ref=e611]
+        - generic [ref=e615]:
+          - generic [ref=e616]:
+            - generic [ref=e617]: "03"
+            - generic [ref=e618]:
+              - img
+              - text: 计划中
+          - generic [ref=e619]:
+            - heading "实时检测系统" [level=3] [ref=e620]
+            - paragraph [ref=e621]: Realtime Detection System
+          - generic [ref=e622]:
+            - generic [ref=e623]: 目标
+            - paragraph [ref=e624]: 从模型走向工程,产品级闭环
+          - generic [ref=e625]:
+            - generic [ref=e626]: 内容
+            - list [ref=e627]:
+              - listitem [ref=e628]:
+                - generic [ref=e629]: ·
+                - generic [ref=e630]: 摄像头 / 视频流输入
+              - listitem [ref=e631]:
+                - generic [ref=e632]: ·
+                - generic [ref=e633]: ByteTrack / BoT-SORT 跟踪
+              - listitem [ref=e634]:
+                - generic [ref=e635]: ·
+                - generic [ref=e636]: FastAPI 服务化接口
+              - listitem [ref=e637]:
+                - generic [ref=e638]: ·
+                - generic [ref=e639]: ONNX / TensorRT 部署
+              - listitem [ref=e640]:
+                - generic [ref=e641]: ·
+                - generic [ref=e642]: FPS / 延迟 / 显存性能监控
+          - generic [ref=e643]:
+            - generic [ref=e644]: serving
+            - generic [ref=e645]: tracking
+            - generic [ref=e646]: ONNX Runtime
+            - generic [ref=e647]: perf monitoring
+    - paragraph [ref=e649]: YOLO26 + ONNX Runtime Web · 浏览器端推理 · 数据不离开设备
+  - region "Notifications alt+T"
