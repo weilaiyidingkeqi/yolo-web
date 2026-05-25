@@ -42,3 +42,6 @@ yarn-error.log*
 
 # OS
 Thumbs.db
+
+# Office temp lock files
+~$*
